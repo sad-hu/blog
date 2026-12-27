@@ -432,7 +432,11 @@ theme = 'DoIt'
 
 # 用于分类的设置
 [taxonomies]
-author = "authors"
-category = "categories"
-tag = "tags"
-series = "series"
+  author = "authors"
+  category = "categories"
+  tag = "tags"
+  series = "series"
+
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
