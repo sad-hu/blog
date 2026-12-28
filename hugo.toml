@@ -45,6 +45,13 @@ title = '一个悲伤的胡'
     title = ""
     weight = 3
 
+[search]
+  enable = true
+  fragments = true
+  [[search.includes]]
+    kind = "{home,page,section,taxonomy,term}"
+  [[search.excludes]]
+    path = "/posts/archive/**"
 
 [params.author]
   name = "sadhu"
