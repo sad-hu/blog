@@ -2,10 +2,10 @@ baseURL = 'https://example.org/'
 defaultContentLanguage = "zh-cn"
 locale = 'zh-CN'
 hasCJKLanguage = true
+enableEmoji = true
+theme = 'DoIt'
 
 title = '一个悲伤的胡'
-
-theme = 'DoIt'
 
 [params]
   # 网站名称
@@ -342,7 +342,7 @@ theme = 'DoIt'
       logoUrl = ""
   # DoIt 新增 | 0.2.14 相关文章推荐配置
   [params.page.related]
-    enable = true
+    enable = false
     count = 5
 
 # DoIt 新增 | 0.2.13 赞赏配置
