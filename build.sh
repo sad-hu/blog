@@ -9,10 +9,10 @@
 set -euo pipefail
 
 # Define tool versions
-DART_SASS_VERSION=2.3.0
-GO_VERSION=1.27.5
+# DART_SASS_VERSION=2.3.0
+# GO_VERSION=1.27.5
 HUGO_VERSION=0.173.1
-NODE_VERSION=26.15.1
+# NODE_VERSION=26.15.1
 
 # Set the build time zone
 TZ=Asia/Shanghai
@@ -44,18 +44,18 @@ main() {
   mkdir -p "${HOME}/.local"
 
   # Install Dart Sass
-  echo "Installing Dart Sass ${DART_SASS_VERSION}..."
-  curl -sfL --output-dir "${build_temp_dir}" -O "https://github.com/sass/dart-sass/releases/download/${DART_SASS_VERSION}/dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz"
-  tar -C "${HOME}/.local" -xf "${build_temp_dir}/dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz"
-  export PATH="${HOME}/.local/dart-sass:${PATH}"
+  # echo "Installing Dart Sass ${DART_SASS_VERSION}..."
+  # curl -sfL --output-dir "${build_temp_dir}" -O "https://github.com/sass/dart-sass/releases/download/${DART_SASS_VERSION}/dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz"
+  # tar -C "${HOME}/.local" -xf "${build_temp_dir}/dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz"
+  # export PATH="${HOME}/.local/dart-sass:${PATH}"
 
   # Install Go
-  if [[ -f "go.mod" ]]; then
-    echo "Installing Go ${GO_VERSION}..."
-    curl -sfL --output-dir "${build_temp_dir}" -O "https://go.dev/dl/go${GO_VERSION}.linux-amd64.tar.gz"
-    tar -C "${HOME}/.local" -xf "${build_temp_dir}/go${GO_VERSION}.linux-amd64.tar.gz"
-    export PATH="${HOME}/.local/go/bin:${PATH}"
-  fi
+  # if [[ -f "go.mod" ]]; then
+  #   echo "Installing Go ${GO_VERSION}..."
+  #   curl -sfL --output-dir "${build_temp_dir}" -O "https://go.dev/dl/go${GO_VERSION}.linux-amd64.tar.gz"
+  #   tar -C "${HOME}/.local" -xf "${build_temp_dir}/go${GO_VERSION}.linux-amd64.tar.gz"
+  #   export PATH="${HOME}/.local/go/bin:${PATH}"
+  # fi
 
   # Install Hugo
   echo "Installing Hugo ${HUGO_VERSION}..."
@@ -65,19 +65,19 @@ main() {
   export PATH="${HOME}/.local/hugo:${PATH}"
 
   # Install Node.js
-  if [[ -f "package-lock.json" ]]; then
-    echo "Installing Node.js ${NODE_VERSION}..."
-    curl -sfL --output-dir "${build_temp_dir}" -O "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.gz"
-    tar -C "${HOME}/.local" -xf "${build_temp_dir}/node-v${NODE_VERSION}-linux-x64.tar.gz"
-    export PATH="${HOME}/.local/node-v${NODE_VERSION}-linux-x64/bin:${PATH}"
-  fi
+  # if [[ -f "package-lock.json" ]]; then
+  #   echo "Installing Node.js ${NODE_VERSION}..."
+  #   curl -sfL --output-dir "${build_temp_dir}" -O "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.gz"
+  #   tar -C "${HOME}/.local" -xf "${build_temp_dir}/node-v${NODE_VERSION}-linux-x64.tar.gz"
+  #   export PATH="${HOME}/.local/node-v${NODE_VERSION}-linux-x64/bin:${PATH}"
+  # fi
 
   # Log tool versions
   echo "Logging tool versions..."
-  command -v sass &> /dev/null && echo "Dart Sass: $(sass --version)" || echo "Dart Sass: not installed"
-  command -v go &> /dev/null && echo "Go: $(go version)" || echo "Go: not installed"
+  # command -v sass &> /dev/null && echo "Dart Sass: $(sass --version)" || echo "Dart Sass: not installed"
+  # command -v go &> /dev/null && echo "Go: $(go version)" || echo "Go: not installed"
   command -v hugo &> /dev/null && echo "Hugo: $(hugo version)" || echo "Hugo: not installed"
-  command -v node &> /dev/null && echo "Node.js: $(node --version)" || echo "Node.js: not installed"
+  # command -v node &> /dev/null && echo "Node.js: $(node --version)" || echo "Node.js: not installed"
 
   # Configure Git
   echo "Configuring Git..."
@@ -96,10 +96,10 @@ main() {
   fi
 
   # Install Node.js dependencies
-  if [[ -f package-lock.json ]]; then
-    echo "Installing Node.js dependencies..."
-    npm ci
-  fi
+  # if [[ -f package-lock.json ]]; then
+  #   echo "Installing Node.js dependencies..."
+  #   npm ci
+  # fi
 
   # Build the project
   echo "Building the project..."
