@@ -282,7 +282,7 @@ title = '一个悲伤的胡'
       enable = true
       # owner/repo
       repo = "sad-hu/blog"
-      issueTerm = "pathname"
+      issueTerm = "url"
       label = "comment"
       lightTheme = "github-light"
       darkTheme = "github-dark"
