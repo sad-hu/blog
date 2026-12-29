@@ -1,4 +1,4 @@
-baseURL = 'https://sadhu.life/'
+baseURL = '/'
 defaultContentLanguage = "zh-cn"
 locale = 'zh-CN'
 hasCJKLanguage = true
