@@ -277,22 +277,16 @@ title = '一个悲伤的胡'
   # DoIt 更改 | 0.2.0 评论系统设置
   [params.page.comment]
     enable = true
-    # DoIt 新增 | 0.2.13 giscus 评论系统设置
-    [params.page.comment.giscus]
+    # DoIt 新增 | 0.2.5 Utterances 评论系统设置
+    [params.page.comment.utterances]
       enable = true
       # owner/repo
-      dataRepo = "sad-hu/blog"
-      dataRepoId = "R_kgDOWjKBBg"
-      dataCategory = "Announcements"
-      dataCategoryId = "DIC_kwDOWjKBBs4DOoeH"
-      dataMapping = "pathname"
-      dataReactionsEnabled = "1"
-      dataEmitMetadata = "0"
-      dataInputPosition = "top"
-      lightTheme = "light"
-      darkTheme = "dark"
-      dataLang = "zh-CN"
-      dataLoading = "lazy"
+      repo = "sad-hu/blog"
+      issueTerm = "pathname"
+      label = "comment"
+      lightTheme = "github-light"
+      darkTheme = "github-dark"
+
   # DoIt 新增 | 0.2.7 第三方库配置
   [params.page.library]
     [params.page.library.css]
