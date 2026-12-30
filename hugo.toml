@@ -332,13 +332,8 @@ title = '一个悲伤的胡'
 
 # 网站验证代码, 用于 Google/Bing/Yandex/Pinterest/Baidu
 [params.verification]
-  google = ""
-  bing = ""
-  yandex = ""
-  pinterest = ""
+  bing = "CF0029735ED940C5F93B6ED3F90CF3C7"
   baidu = ""
-  so = "" # 360 search
-  sogou = ""
 
 # DoIt 新增 | 0.2.7 Cookie 许可配置
 [params.cookieconsent]
