@@ -330,11 +330,6 @@ title = '一个悲伤的胡'
   link = "https://www.buymeacoffee.com" # 你的赞赏页面的地址
   custom = "" # 自定义 HTML
 
-# 网站验证代码, 用于 Google/Bing/Yandex/Pinterest/Baidu
-[params.verification]
-  bing = "CF0029735ED940C5F93B6ED3F90CF3C7"
-  baidu = ""
-
 # DoIt 新增 | 0.2.7 Cookie 许可配置
 [params.cookieconsent]
   enable = false
